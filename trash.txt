@@ -1,2 +1,2 @@
-lock = true
+lock = false
 content = <color=#00F2EA><i><b>Bản mod được làm bởi Team 4T4Đ</b></i></color>\n<color=#FFEB38><b><i>- Tờ Hưng</i></b></color>\n<color=#5865F2><i><b>- Nguyên Leaker</b></i></color>\n<color=#EB3734><i><b>- Tháp Chủ Ed</b></i></color>\n<color=#0FF2FA><i><b>- Dũng</b></i></color>\n<color=#B187F5><i><b>- Person</b></i></color>
