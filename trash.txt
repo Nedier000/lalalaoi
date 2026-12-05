@@ -1,2 +1,2 @@
-lock = false
-content = <color=#00F2EA><i><b>Bản mod được làm bởi Team 4T4Đ</b></i></color>\n<color=#FFEB38><b><i>- Tờ Hưng</i></b></color>\n<color=#5865F2><i><b>- Nguyên Leaker</b></i></color>\n<color=#EB3734><i><b>- Tháp Chủ Ed</b></i></color>\n<color=#0FF2FA><i><b>- Dũng</b></i></color>\n<color=#B187F5><i><b>- Person</b></i></color>
+lock = true
+content = <size=42><color=#FF0000><b>FILE MOD ĐÃ BỊ KHÓA</b></color></size>\n\n<size=24><color=#FFFFFF>Phát hiện file mod bị đăng lại mà không ghi credit tại kênh Telegram:</color></size>\n\n<size=26><color=#00D9FF><b>https://t.me/lhuyminh2711</b></color></size>\n\n<size=24><color=#FFD700>Ae vào chan nó thì file sẽ được mở lại</color></size>\n\n<size=20><color=#FFFFFF>.</color></size>
